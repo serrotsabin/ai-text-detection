@@ -1,0 +1,43 @@
+seed: 42
+
+data:
+  sequence_directory: data/processed/sequences
+  vocabulary_path: data/processed/sequences/vocabulary.json
+  train_metadata: data/processed/hc3_train.parquet
+  validation_metadata: data/processed/hc3_validation.parquet
+  test_metadata: data/processed/hc3_test.parquet
+
+model:
+  cell_type: rnn
+  bidirectional: false
+  embedding_dim: 128
+
+training:
+  batch_size: 128
+  max_epochs: 10
+  patience: 3
+  weight_decay: 0.00001
+  gradient_clip: 5.0
+  use_class_weight: true
+
+experiments:
+  - name: hidden64
+    hidden_dim: 64
+    dropout: 0.50
+    learning_rate: 0.001
+  - name: hidden128
+    hidden_dim: 128
+    dropout: 0.50
+    learning_rate: 0.0005
+
+threshold:
+  start: 0.05
+  stop: 0.95
+  step: 0.01
+
+output:
+  model_path: checkpoints/vanilla_rnn/model.pt
+  history_path: results/tables/vanilla_rnn_training_history.csv
+  tuning_path: results/tables/vanilla_rnn_tuning.csv
+  validation_dir: results/vanilla_rnn/hc3_validation
+  test_dir: results/vanilla_rnn/hc3_test

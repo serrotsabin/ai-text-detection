@@ -1,0 +1,28 @@
+{
+ "row": {
+  "model": "distilbert",
+  "held_out_domain": "medicine",
+  "source_train": 53717,
+  "source_validation": 11544,
+  "target_test_n": 382,
+  "target_all_n": 2549,
+  "threshold": 0.95,
+  "in_domain_ref_macro_f1": 0.9973813196229648,
+  "in_domain_ref_auroc": 0.9999177293294941,
+  "target_test_macro_f1": 0.9500478324007735,
+  "target_test_auroc": 0.9982448923625393,
+  "target_test_accuracy": 0.9502617801047121,
+  "target_test_human_recall": 0.9037433155080213,
+  "target_test_ai_recall": 0.9948717948717949,
+  "target_test_human_predicted_as_ai": 18,
+  "target_test_ai_predicted_as_human": 1,
+  "target_test_errors": 19,
+  "source_val_macro_f1": null,
+  "macro_f1_drop_vs_in_domain": -0.04733348722219133,
+  "fold_seconds": 199.09002590179443
+ },
+ "fold_config": {
+  "config": "configs/distilbert_server.yaml",
+  "checkpoint": "checkpoints/distilbert_heldout_medicine"
+ }
+}

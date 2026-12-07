@@ -1,0 +1,28 @@
+{
+ "row": {
+  "model": "distilbert",
+  "held_out_domain": "reddit_eli5",
+  "source_train": 12065,
+  "source_validation": 2601,
+  "target_test_n": 9325,
+  "target_all_n": 62087,
+  "threshold": 0.94,
+  "in_domain_ref_macro_f1": 0.9976368425437689,
+  "in_domain_ref_auroc": 0.9999940849522739,
+  "target_test_macro_f1": 0.9819763859753516,
+  "target_test_auroc": 0.9982726865680738,
+  "target_test_accuracy": 0.9861662198391421,
+  "target_test_human_recall": 0.9923177272068415,
+  "target_test_ai_recall": 0.9686727122835944,
+  "target_test_human_predicted_as_ai": 53,
+  "target_test_ai_predicted_as_human": 76,
+  "target_test_errors": 129,
+  "source_val_macro_f1": null,
+  "macro_f1_drop_vs_in_domain": -0.015660456568417302,
+  "fold_seconds": 58.41165781021118
+ },
+ "fold_config": {
+  "config": "configs/distilbert_server.yaml",
+  "checkpoint": "checkpoints/distilbert_heldout_reddit_eli5"
+ }
+}

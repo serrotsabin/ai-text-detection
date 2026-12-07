@@ -1,0 +1,19 @@
+seed: 42
+
+data:
+  train_path: data/processed/hc3_train.parquet
+  validation_path: data/processed/hc3_validation.parquet
+  test_path: data/processed/hc3_test.parquet
+
+tokenization:
+  lowercase: true
+  vocabulary_size: 30000
+  minimum_frequency: 2
+  length_percentile: 95
+  minimum_sequence_length: 64
+  maximum_sequence_length: 512
+
+output:
+  directory: data/processed/sequences
+  vocabulary_file: vocabulary.json
+  statistics_path: results/tables/token_sequence_statistics.csv

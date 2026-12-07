@@ -1,0 +1,16 @@
+seed: 42
+model_name: distilbert/distilbert-base-uncased
+maximum_length: 256
+train_batch_size: 32
+evaluation_batch_size: 32
+gradient_accumulation_steps: 1
+learning_rate: 0.00002
+weight_decay: 0.01
+maximum_epochs: 2
+warmup_fraction: 0.10
+early_stopping_patience: 1
+gradient_clip_norm: 1.0
+class_weighted_loss: true
+num_workers: 0
+log_every_optimizer_steps: 100
+

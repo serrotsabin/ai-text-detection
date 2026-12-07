@@ -1,0 +1,4 @@
+subset,raw_rows,after_empty_removed,conflicting_label_texts_removed,exact_duplicates_removed,hc3_overlap_removed,src_label_mismatch,final_rows,human,ai,output,identical_to_main_study_file
+ood_gpt,1562,1562,0,0,0,0,1562,762,800,data/processed/mage_ood_gpt_recheck.parquet,False
+ood_gpt_para,2362,2362,0,0,0,800,2362,762,1600,data/processed/mage_ood_gpt_para.parquet,
+main_test,56819,56819,0,0,0,0,56819,28741,28078,data/processed/mage_main_test.parquet,

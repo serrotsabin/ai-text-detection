@@ -1,0 +1,10 @@
+data/raw/
+data/processed/
+checkpoints/
+*.pt
+*.safetensors
+*.joblib
+*.parquet
+.DS_Store
+__pycache__/
+*.pyc

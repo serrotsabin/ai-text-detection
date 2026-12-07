@@ -1,0 +1,5 @@
+transformation,label_name,sample_count,changed_count,changed_fraction,seed,typo_word_fraction
+punctuation_removed,ai,3939,3938,0.9997461284589998,42,
+punctuation_removed,human,7964,7940,0.9969864389753893,42,
+typo_swap_5pct,ai,3939,3939,1.0,42,0.05
+typo_swap_5pct,human,7964,7958,0.9992466097438473,42,0.05

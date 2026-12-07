@@ -1,0 +1,33 @@
+{
+  "accuracy": 0.9840891010342084,
+  "ai_f1": 0.9850523168908819,
+  "ai_precision": 0.9821162444113264,
+  "ai_predicted_as_human": 8,
+  "ai_recall": 0.9880059970014993,
+  "ai_support": 667,
+  "auroc": 0.999161436231037,
+  "average_recall": 0.9838335069753259,
+  "dataset_name": "HC3 test, held-out domain finance",
+  "fold_config": {
+    "checkpoint": "checkpoints/distilbert_heldout_finance",
+    "config": "configs/distilbert_server.yaml"
+  },
+  "held_out_domain": "finance",
+  "human_f1": 0.9829931972789115,
+  "human_precision": 0.9863481228668942,
+  "human_predicted_as_ai": 12,
+  "human_recall": 0.9796610169491525,
+  "human_support": 590,
+  "inference_seconds": null,
+  "macro_f1": 0.9840227570848967,
+  "model_name": "distilbert_heldout_finance",
+  "parameter_count": null,
+  "sample_count": 1257,
+  "seed": 42,
+  "selection": "source-domain validation only",
+  "split_name": "test",
+  "threshold": 0.95,
+  "training_seconds": null,
+  "true_ai": 659,
+  "true_human": 578
+}

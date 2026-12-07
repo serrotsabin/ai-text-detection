@@ -1,0 +1,74 @@
+check,status,detail
+"HC3 flattened samples = 85,431",PASS,85431
+"HC3 unique samples = 79,331 (53,086 H / 26,245 AI)",PASS,
+"split sizes 55,498 / 11,930 / 11,903",PASS,
+split manifest SHA-256,PASS,e8872cc801c6c87c
+zero question overlap across splits,PASS,
+zero exact-text overlap across splits,PASS,
+"MAGE GPT-4 OOD 1,562 = 762 H / 800 AI",PASS,
+MAGE label inversion,PASS,
+MAGE has no exact overlap with HC3,PASS,
+metrics recomputed: results/surface_baseline/hc3_test,PASS,macro_f1=0.9548
+metrics recomputed: results/surface_baseline/hc3_validation,PASS,macro_f1=0.9563
+metrics recomputed: results/mage_transfer/surface_only,PASS,macro_f1=0.6160
+headline numbers: surface,PASS,"(0.9548, 0.9899, 482, 0.616, 0.6729)"
+threshold frozen (validation = test = MAGE): surface,PASS,0.6
+metrics recomputed: results/logistic_regression/hc3_test,PASS,macro_f1=0.9841
+metrics recomputed: results/logistic_regression/hc3_validation,PASS,macro_f1=0.9835
+metrics recomputed: results/mage_transfer/logistic_regression,PASS,macro_f1=0.5627
+headline numbers: tfidf_lr,PASS,"(0.9841, 0.9986, 167, 0.5627, 0.7865)"
+threshold frozen (validation = test = MAGE): tfidf_lr,PASS,0.46
+metrics recomputed: results/tfidf_mlp/hc3_test,PASS,macro_f1=0.9828
+metrics recomputed: results/tfidf_mlp/hc3_validation,PASS,macro_f1=0.9839
+metrics recomputed: results/mage_transfer/tfidf_mlp,PASS,macro_f1=0.5337
+headline numbers: tfidf_mlp,PASS,"(0.9828, 0.9986, 181, 0.5337, 0.7757)"
+threshold frozen (validation = test = MAGE): tfidf_mlp,PASS,0.67
+metrics recomputed: results/text_cnn/hc3_test,PASS,macro_f1=0.9890
+metrics recomputed: results/text_cnn/hc3_validation,PASS,macro_f1=0.9900
+metrics recomputed: results/mage_transfer/text_cnn,PASS,macro_f1=0.6089
+headline numbers: text_cnn,PASS,"(0.989, 0.9994, 116, 0.6089, 0.8144)"
+threshold frozen (validation = test = MAGE): text_cnn,PASS,0.49
+metrics recomputed: results/vanilla_rnn/hc3_test,PASS,macro_f1=0.9397
+metrics recomputed: results/vanilla_rnn/hc3_validation,PASS,macro_f1=0.9407
+metrics recomputed: results/mage_transfer/vanilla_rnn,PASS,macro_f1=0.6279
+headline numbers: vanilla_rnn,PASS,"(0.9397, 0.9776, 640, 0.6279, 0.7881)"
+threshold frozen (validation = test = MAGE): vanilla_rnn,PASS,0.95
+metrics recomputed: results/bilstm/hc3_test,PASS,macro_f1=0.9805
+metrics recomputed: results/bilstm/hc3_validation,PASS,macro_f1=0.9790
+metrics recomputed: results/mage_transfer/bilstm,PASS,macro_f1=0.4974
+headline numbers: bilstm,PASS,"(0.9805, 0.9977, 205, 0.4974, 0.8003)"
+threshold frozen (validation = test = MAGE): bilstm,PASS,0.79
+metrics recomputed: results/distilbert/hc3_test,PASS,macro_f1=0.9954
+metrics recomputed: results/distilbert/hc3_validation,PASS,macro_f1=0.9951
+metrics recomputed: results/distilbert/mage_transfer,PASS,macro_f1=0.7366
+headline numbers: distilbert,PASS,"(0.9954, 0.9999, 49, 0.7366, 0.8828)"
+threshold frozen (validation = test = MAGE): distilbert,PASS,0.94
+metrics recomputed: results/content_robustness/punctuation_removed/bilstm,PASS,macro_f1=0.9526
+metrics recomputed: results/content_robustness/punctuation_removed/distilbert,PASS,macro_f1=0.7235
+metrics recomputed: results/content_robustness/punctuation_removed/logistic_regression,PASS,macro_f1=0.9836
+metrics recomputed: results/content_robustness/punctuation_removed/surface_only,PASS,macro_f1=0.7162
+metrics recomputed: results/content_robustness/punctuation_removed/text_cnn,PASS,macro_f1=0.9563
+metrics recomputed: results/content_robustness/punctuation_removed/tfidf_mlp,PASS,macro_f1=0.9820
+metrics recomputed: results/content_robustness/punctuation_removed/vanilla_rnn,PASS,macro_f1=0.8892
+metrics recomputed: results/content_robustness/typo_swap_5pct/bilstm,PASS,macro_f1=0.9755
+metrics recomputed: results/content_robustness/typo_swap_5pct/distilbert,PASS,macro_f1=0.9952
+metrics recomputed: results/content_robustness/typo_swap_5pct/logistic_regression,PASS,macro_f1=0.9839
+metrics recomputed: results/content_robustness/typo_swap_5pct/surface_only,PASS,macro_f1=0.9548
+metrics recomputed: results/content_robustness/typo_swap_5pct/text_cnn,PASS,macro_f1=0.9866
+metrics recomputed: results/content_robustness/typo_swap_5pct/tfidf_mlp,PASS,macro_f1=0.9819
+metrics recomputed: results/content_robustness/typo_swap_5pct/vanilla_rnn,PASS,macro_f1=0.9390
+metrics recomputed: results/formatting_robustness/bilstm,PASS,macro_f1=0.9805
+metrics recomputed: results/formatting_robustness/distilbert,PASS,macro_f1=0.9954
+metrics recomputed: results/formatting_robustness/logistic_regression,PASS,macro_f1=0.9841
+metrics recomputed: results/formatting_robustness/surface_only,PASS,macro_f1=0.8675
+metrics recomputed: results/formatting_robustness/text_cnn,PASS,macro_f1=0.9890
+metrics recomputed: results/formatting_robustness/tfidf_mlp,PASS,macro_f1=0.9828
+metrics recomputed: results/formatting_robustness/vanilla_rnn,PASS,macro_f1=0.9397
+"bootstrap CIs: 10,000 question resamples",PASS,
+checkpoint reproduces saved predictions: surface,PASS,"max diff 0.0e+00, label flips 0/300"
+checkpoint reproduces saved predictions: tfidf_lr,PASS,"max diff 0.0e+00, label flips 0/300"
+checkpoint reproduces saved predictions: tfidf_mlp,PASS,"max diff 3.0e-08, label flips 0/300"
+checkpoint reproduces saved predictions: text_cnn,PASS,"max diff 0.0e+00, label flips 0/300"
+checkpoint reproduces saved predictions: vanilla_rnn,PASS,"max diff 6.0e-08, label flips 0/300"
+checkpoint reproduces saved predictions: bilstm,PASS,"max diff 8.9e-08, label flips 0/300"
+checkpoint reproduces saved predictions: distilbert,PASS,"max diff 3.3e-06, label flips 0/300"

@@ -1,0 +1,28 @@
+{
+ "row": {
+  "model": "distilbert",
+  "held_out_domain": "wiki_csai",
+  "source_train": 54370,
+  "source_validation": 11687,
+  "target_test_n": 242,
+  "target_all_n": 1613,
+  "threshold": 0.92,
+  "in_domain_ref_macro_f1": 0.9415741187831965,
+  "in_domain_ref_auroc": 0.9970558028072578,
+  "target_test_macro_f1": 0.8267096312209095,
+  "target_test_auroc": 0.9927079767203012,
+  "target_test_accuracy": 0.8347107438016529,
+  "target_test_human_recall": 0.6521739130434783,
+  "target_test_ai_recall": 1.0,
+  "target_test_human_predicted_as_ai": 40,
+  "target_test_ai_predicted_as_human": 0,
+  "target_test_errors": 40,
+  "source_val_macro_f1": null,
+  "macro_f1_drop_vs_in_domain": -0.11486448756228707,
+  "fold_seconds": 201.33561778068542
+ },
+ "fold_config": {
+  "config": "configs/distilbert_server.yaml",
+  "checkpoint": "checkpoints/distilbert_heldout_wiki_csai"
+ }
+}

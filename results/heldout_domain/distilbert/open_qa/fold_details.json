@@ -1,0 +1,28 @@
+{
+ "row": {
+  "model": "distilbert",
+  "held_out_domain": "open_qa",
+  "source_train": 52214,
+  "source_validation": 11222,
+  "target_test_n": 697,
+  "target_all_n": 4689,
+  "threshold": 0.94,
+  "in_domain_ref_macro_f1": 0.9844402277039848,
+  "in_domain_ref_auroc": 0.9982239774081101,
+  "target_test_macro_f1": 0.9352761541910647,
+  "target_test_auroc": 0.9866743149627145,
+  "target_test_accuracy": 0.9497847919655668,
+  "target_test_human_recall": 0.9595375722543352,
+  "target_test_ai_recall": 0.9465648854961832,
+  "target_test_human_predicted_as_ai": 7,
+  "target_test_ai_predicted_as_human": 28,
+  "target_test_errors": 35,
+  "source_val_macro_f1": null,
+  "macro_f1_drop_vs_in_domain": -0.04916407351292007,
+  "fold_seconds": 193.97475218772888
+ },
+ "fold_config": {
+  "config": "configs/distilbert_server.yaml",
+  "checkpoint": "checkpoints/distilbert_heldout_open_qa"
+ }
+}

@@ -1,0 +1,5 @@
+evaluation,model,error_type,error_count,total_samples,error_percentage_of_all_samples,mean_word_count,median_word_count,mean_wrong_class_confidence
+HC3 held-out test,distilbert,human_predicted_as_ai,42,11903,0.35285222212887507,150.38095238095238,112.5,0.9906332265763056
+HC3 held-out test,distilbert,ai_predicted_as_human,7,11903,0.05880870368814584,75.0,11.0,0.5246171946138409
+MAGE GPT-4 zero-shot transfer,distilbert,human_predicted_as_ai,39,1562,2.496798975672215,174.02564102564102,143.0,0.9837137460708618
+MAGE GPT-4 zero-shot transfer,distilbert,ai_predicted_as_human,359,1562,22.98335467349552,223.65459610027855,247.0,0.818268993265114

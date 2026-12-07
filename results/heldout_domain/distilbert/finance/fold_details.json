@@ -1,0 +1,28 @@
+{
+ "row": {
+  "model": "distilbert",
+  "held_out_domain": "finance",
+  "source_train": 49626,
+  "source_validation": 10666,
+  "target_test_n": 1257,
+  "target_all_n": 8393,
+  "threshold": 0.95,
+  "in_domain_ref_macro_f1": 0.9928109762723454,
+  "in_domain_ref_auroc": 0.9997306431529999,
+  "target_test_macro_f1": 0.9840227570848967,
+  "target_test_auroc": 0.999161436231037,
+  "target_test_accuracy": 0.9840891010342084,
+  "target_test_human_recall": 0.9796610169491525,
+  "target_test_ai_recall": 0.9880059970014993,
+  "target_test_human_predicted_as_ai": 12,
+  "target_test_ai_predicted_as_human": 8,
+  "target_test_errors": 20,
+  "source_val_macro_f1": null,
+  "macro_f1_drop_vs_in_domain": -0.008788219187448654,
+  "fold_seconds": 183.0757052898407
+ },
+ "fold_config": {
+  "config": "configs/distilbert_server.yaml",
+  "checkpoint": "checkpoints/distilbert_heldout_finance"
+ }
+}
