@@ -1,100 +1,111 @@
 model,variant,subset,generator_family,n_ai,ai_recall,mean_ai_probability
-surface,frozen,mage_ood_gpt4_paraphrased,GPT-4 paraphrased by GPT-3.5,1600,0.45625,0.5271768226463293
-surface,frozen,mage_main_test,BigScience,2693,0.3037504641663572,0.35594490814351437
-surface,frozen,mage_main_test,EleutherAI,1442,0.006934812760055479,0.018784403193129753
-surface,frozen,mage_main_test,FLAN-T5,4660,0.44206008583690987,0.5146461012907686
-surface,frozen,mage_main_test,GLM,919,0.30903155603917304,0.33083157694150045
+surface,frozen,mage_ood_gpt4_paraphrased,GPT-4 paraphrased by GPT-3.5,800,0.5475,0.5891247789406904
+surface,frozen,mage_ood_gpt4_paraphrased,Human text paraphrased by GPT-3.5,800,0.365,0.46522886635196814
+tfidf_lr,frozen,mage_ood_gpt4_paraphrased,GPT-4 paraphrased by GPT-3.5,800,0.34,0.348242621070631
+tfidf_lr,frozen,mage_ood_gpt4_paraphrased,Human text paraphrased by GPT-3.5,800,0.20875,0.2527171311499363
+tfidf_mlp,frozen,mage_ood_gpt4_paraphrased,GPT-4 paraphrased by GPT-3.5,800,0.2925,0.3693920577156652
+tfidf_mlp,frozen,mage_ood_gpt4_paraphrased,Human text paraphrased by GPT-3.5,800,0.2075,0.270557551506767
+text_cnn,frozen,mage_ood_gpt4_paraphrased,GPT-4 paraphrased by GPT-3.5,800,0.355,0.3595512367665578
+text_cnn,frozen,mage_ood_gpt4_paraphrased,Human text paraphrased by GPT-3.5,800,0.205,0.21382146290113394
+vanilla_rnn,frozen,mage_ood_gpt4_paraphrased,GPT-4 paraphrased by GPT-3.5,800,0.4725,0.5236897214793135
+vanilla_rnn,frozen,mage_ood_gpt4_paraphrased,Human text paraphrased by GPT-3.5,800,0.2225,0.28339247457915917
+bilstm,frozen,mage_ood_gpt4_paraphrased,GPT-4 paraphrased by GPT-3.5,800,0.22125,0.2884688024847168
+bilstm,frozen,mage_ood_gpt4_paraphrased,Human text paraphrased by GPT-3.5,800,0.0775,0.1395671718280262
+distilbert,frozen,mage_ood_gpt4_paraphrased,GPT-4 paraphrased by GPT-3.5,800,0.59375,0.6680096677495748
+distilbert,frozen,mage_ood_gpt4_paraphrased,Human text paraphrased by GPT-3.5,800,0.335,0.4333520902431974
+bilstm,augmented_all_three,mage_ood_gpt4_paraphrased,GPT-4 paraphrased by GPT-3.5,800,0.2,0.24665978341796366
+bilstm,augmented_all_three,mage_ood_gpt4_paraphrased,Human text paraphrased by GPT-3.5,800,0.08125,0.1151725037883324
+surface,augmented_all_three,mage_ood_gpt4_paraphrased,GPT-4 paraphrased by GPT-3.5,800,0.4425,0.47764146771596844
+surface,augmented_all_three,mage_ood_gpt4_paraphrased,Human text paraphrased by GPT-3.5,800,0.25625,0.3284046400014762
+text_cnn,augmented_all_three,mage_ood_gpt4_paraphrased,GPT-4 paraphrased by GPT-3.5,800,0.38875,0.5278804425138957
+text_cnn,augmented_all_three,mage_ood_gpt4_paraphrased,Human text paraphrased by GPT-3.5,800,0.21875,0.3448219308236709
+tfidf_lr,augmented_all_three,mage_ood_gpt4_paraphrased,GPT-4 paraphrased by GPT-3.5,800,0.33625,0.3896341569834098
+tfidf_lr,augmented_all_three,mage_ood_gpt4_paraphrased,Human text paraphrased by GPT-3.5,800,0.2075,0.285018287469495
+surface,frozen,mage_main_test,BigScience,2693,0.3037504641663572,0.3559449081435143
+surface,frozen,mage_main_test,EleutherAI,1442,0.0069348127600554,0.0187844031931297
+surface,frozen,mage_main_test,FLAN-T5,4660,0.4420600858369098,0.5146461012907686
+surface,frozen,mage_main_test,GLM,919,0.309031556039173,0.3308315769415004
 surface,frozen,mage_main_test,LLaMA,3710,0.3345013477088949,0.3700474386463139
-surface,frozen,mage_main_test,OPT,8012,0.01709935097353969,0.06006419474417461
-surface,frozen,mage_main_test,OpenAI GPT-3,4378,0.418227501142074,0.49954606762445586
+surface,frozen,mage_main_test,OPT,8012,0.0170993509735396,0.0600641947441746
+surface,frozen,mage_main_test,OpenAI GPT-3,4378,0.418227501142074,0.4995460676244558
 surface,frozen,mage_main_test,OpenAI GPT-3.5,2264,0.5803886925795053,0.6126399647058058
-tfidf_lr,frozen,mage_ood_gpt4_paraphrased,GPT-4 paraphrased by GPT-3.5,1600,0.274375,0.30047987611028365
-tfidf_lr,frozen,mage_main_test,BigScience,2693,0.0207946528035648,0.056329410456442706
-tfidf_lr,frozen,mage_main_test,EleutherAI,1442,0.009015256588072122,0.029263061922630257
-tfidf_lr,frozen,mage_main_test,FLAN-T5,4660,0.0203862660944206,0.055361454715450356
+tfidf_lr,frozen,mage_main_test,BigScience,2693,0.0207946528035648,0.0563294104564427
+tfidf_lr,frozen,mage_main_test,EleutherAI,1442,0.0090152565880721,0.0292630619226302
+tfidf_lr,frozen,mage_main_test,FLAN-T5,4660,0.0203862660944206,0.0553614547154503
 tfidf_lr,frozen,mage_main_test,GLM,919,0.1882480957562568,0.2024046317265268
-tfidf_lr,frozen,mage_main_test,LLaMA,3710,0.16981132075471697,0.19401508669424714
-tfidf_lr,frozen,mage_main_test,OPT,8012,0.046305541687468796,0.07666059887300453
-tfidf_lr,frozen,mage_main_test,OpenAI GPT-3,4378,0.20488807674737322,0.2308365618539241
-tfidf_lr,frozen,mage_main_test,OpenAI GPT-3.5,2264,0.41431095406360424,0.40804794930821575
-tfidf_mlp,frozen,mage_ood_gpt4_paraphrased,GPT-4 paraphrased by GPT-3.5,1600,0.25,0.31997480461121613
-tfidf_mlp,frozen,mage_main_test,BigScience,2693,0.02116598588934274,0.05174079133319296
-tfidf_mlp,frozen,mage_main_test,EleutherAI,1442,0.0048543689320388345,0.016538393070229897
-tfidf_mlp,frozen,mage_main_test,FLAN-T5,4660,0.025965665236051504,0.05490605240924813
-tfidf_mlp,frozen,mage_main_test,GLM,919,0.18280739934711643,0.22155127930403454
+tfidf_lr,frozen,mage_main_test,LLaMA,3710,0.1698113207547169,0.1940150866942471
+tfidf_lr,frozen,mage_main_test,OPT,8012,0.0463055416874687,0.0766605988730045
+tfidf_lr,frozen,mage_main_test,OpenAI GPT-3,4378,0.2048880767473732,0.2308365618539241
+tfidf_lr,frozen,mage_main_test,OpenAI GPT-3.5,2264,0.4143109540636042,0.4080479493082157
+tfidf_mlp,frozen,mage_main_test,BigScience,2693,0.0211659858893427,0.0517407913331929
+tfidf_mlp,frozen,mage_main_test,EleutherAI,1442,0.0048543689320388,0.0165383930702298
+tfidf_mlp,frozen,mage_main_test,FLAN-T5,4660,0.0259656652360515,0.0549060524092481
+tfidf_mlp,frozen,mage_main_test,GLM,919,0.1828073993471164,0.2215512793040345
 tfidf_mlp,frozen,mage_main_test,LLaMA,3710,0.161455525606469,0.2119063836274097
-tfidf_mlp,frozen,mage_main_test,OPT,8012,0.035696455317024464,0.06221859020386333
-tfidf_mlp,frozen,mage_main_test,OpenAI GPT-3,4378,0.19483782549109183,0.2556828344655097
-tfidf_mlp,frozen,mage_main_test,OpenAI GPT-3.5,2264,0.39885159010600707,0.46227151001094374
-text_cnn,frozen,mage_ood_gpt4_paraphrased,GPT-4 paraphrased by GPT-3.5,1600,0.28,0.28668634983384583
-text_cnn,frozen,mage_main_test,BigScience,2693,0.032677311548458966,0.051101654080599974
-text_cnn,frozen,mage_main_test,EleutherAI,1442,0.004160887656033287,0.013544547973470874
-text_cnn,frozen,mage_main_test,FLAN-T5,4660,0.030686695278969958,0.046790684498570406
-text_cnn,frozen,mage_main_test,GLM,919,0.1926006528835691,0.20143978328579693
-text_cnn,frozen,mage_main_test,LLaMA,3710,0.19164420485175201,0.2007172442557738
-text_cnn,frozen,mage_main_test,OPT,8012,0.045057413879181225,0.05738349875582167
-text_cnn,frozen,mage_main_test,OpenAI GPT-3,4378,0.28300593878483327,0.292233599776374
-text_cnn,frozen,mage_main_test,OpenAI GPT-3.5,2264,0.4995583038869258,0.49439398106396537
-vanilla_rnn,frozen,mage_ood_gpt4_paraphrased,GPT-4 paraphrased by GPT-3.5,1600,0.3475,0.4035410980292363
-vanilla_rnn,frozen,mage_main_test,BigScience,2693,0.06312662458225028,0.11213746751221834
-vanilla_rnn,frozen,mage_main_test,EleutherAI,1442,0.03398058252427184,0.06625319017231691
-vanilla_rnn,frozen,mage_main_test,FLAN-T5,4660,0.0684549356223176,0.12565127596670816
-vanilla_rnn,frozen,mage_main_test,GLM,919,0.2426550598476605,0.30202060793977437
-vanilla_rnn,frozen,mage_main_test,LLaMA,3710,0.24609164420485174,0.321150839271782
-vanilla_rnn,frozen,mage_main_test,OPT,8012,0.0755117324013979,0.11659223103455928
-vanilla_rnn,frozen,mage_main_test,OpenAI GPT-3,4378,0.28711740520785745,0.3617077122750667
+tfidf_mlp,frozen,mage_main_test,OPT,8012,0.0356964553170244,0.0622185902038633
+tfidf_mlp,frozen,mage_main_test,OpenAI GPT-3,4378,0.1948378254910918,0.2556828344655097
+tfidf_mlp,frozen,mage_main_test,OpenAI GPT-3.5,2264,0.398851590106007,0.4622715100109437
+text_cnn,frozen,mage_main_test,BigScience,2693,0.0326773115484589,0.0511016540805999
+text_cnn,frozen,mage_main_test,EleutherAI,1442,0.0041608876560332,0.0135445479734708
+text_cnn,frozen,mage_main_test,FLAN-T5,4660,0.0306866952789699,0.0467906844985704
+text_cnn,frozen,mage_main_test,GLM,919,0.1926006528835691,0.2014397832857969
+text_cnn,frozen,mage_main_test,LLaMA,3710,0.191644204851752,0.2007172442557738
+text_cnn,frozen,mage_main_test,OPT,8012,0.0450574138791812,0.0573834987558216
+text_cnn,frozen,mage_main_test,OpenAI GPT-3,4378,0.2830059387848332,0.292233599776374
+text_cnn,frozen,mage_main_test,OpenAI GPT-3.5,2264,0.4995583038869258,0.4943939810639653
+vanilla_rnn,frozen,mage_main_test,BigScience,2693,0.0631266245822502,0.1121374675122183
+vanilla_rnn,frozen,mage_main_test,EleutherAI,1442,0.0339805825242718,0.0662531901723169
+vanilla_rnn,frozen,mage_main_test,FLAN-T5,4660,0.0684549356223176,0.1256512759667081
+vanilla_rnn,frozen,mage_main_test,GLM,919,0.2426550598476605,0.3020206079397743
+vanilla_rnn,frozen,mage_main_test,LLaMA,3710,0.2460916442048517,0.321150839271782
+vanilla_rnn,frozen,mage_main_test,OPT,8012,0.0755117324013979,0.1165922310345592
+vanilla_rnn,frozen,mage_main_test,OpenAI GPT-3,4378,0.2871174052078574,0.3617077122750667
 vanilla_rnn,frozen,mage_main_test,OpenAI GPT-3.5,2264,0.5406360424028268,0.6092879067161927
-bilstm,frozen,mage_ood_gpt4_paraphrased,GPT-4 paraphrased by GPT-3.5,1600,0.149375,0.2140179871563715
-bilstm,frozen,mage_main_test,BigScience,2693,0.02227998514667657,0.04041642138100189
-bilstm,frozen,mage_main_test,EleutherAI,1442,0.0013869625520110957,0.0037237080707688674
-bilstm,frozen,mage_main_test,FLAN-T5,4660,0.0296137339055794,0.04880764346016507
-bilstm,frozen,mage_main_test,GLM,919,0.11969532100108814,0.15240968889016646
-bilstm,frozen,mage_main_test,LLaMA,3710,0.11725067385444744,0.15614514638342192
-bilstm,frozen,mage_main_test,OPT,8012,0.011357963055416875,0.02271763055040795
-bilstm,frozen,mage_main_test,OpenAI GPT-3,4378,0.18433074463225216,0.22882699404706752
-bilstm,frozen,mage_main_test,OpenAI GPT-3.5,2264,0.37720848056537104,0.44296172718136095
-distilbert,frozen,mage_ood_gpt4_paraphrased,GPT-4 paraphrased by GPT-3.5,1600,0.464375,0.5506808789963862
-distilbert,frozen,mage_main_test,BigScience,2693,0.057927961381359076,0.08026707100221595
-distilbert,frozen,mage_main_test,EleutherAI,1442,0.006934812760055479,0.015166464670733496
-distilbert,frozen,mage_main_test,FLAN-T5,4660,0.0555793991416309,0.07375768340472719
-distilbert,frozen,mage_main_test,GLM,919,0.41240478781284007,0.46866883620997996
+bilstm,frozen,mage_main_test,BigScience,2693,0.0222799851466765,0.0404164213810018
+bilstm,frozen,mage_main_test,EleutherAI,1442,0.001386962552011,0.0037237080707688
+bilstm,frozen,mage_main_test,FLAN-T5,4660,0.0296137339055794,0.048807643460165
+bilstm,frozen,mage_main_test,GLM,919,0.1196953210010881,0.1524096888901664
+bilstm,frozen,mage_main_test,LLaMA,3710,0.1172506738544474,0.1561451463834219
+bilstm,frozen,mage_main_test,OPT,8012,0.0113579630554168,0.0227176305504079
+bilstm,frozen,mage_main_test,OpenAI GPT-3,4378,0.1843307446322521,0.2288269940470675
+bilstm,frozen,mage_main_test,OpenAI GPT-3.5,2264,0.377208480565371,0.4429617271813609
+distilbert,frozen,mage_main_test,BigScience,2693,0.057927961381359,0.0802670710022159
+distilbert,frozen,mage_main_test,EleutherAI,1442,0.0069348127600554,0.0151664646707334
+distilbert,frozen,mage_main_test,FLAN-T5,4660,0.0555793991416309,0.0737576834047271
+distilbert,frozen,mage_main_test,GLM,919,0.41240478781284,0.4686688362099799
 distilbert,frozen,mage_main_test,LLaMA,3710,0.3452830188679245,0.4091803289766171
-distilbert,frozen,mage_main_test,OPT,8012,0.04792810783824263,0.07428400512290809
+distilbert,frozen,mage_main_test,OPT,8012,0.0479281078382426,0.074284005122908
 distilbert,frozen,mage_main_test,OpenAI GPT-3,4378,0.5253540429419826,0.5826901668164612
 distilbert,frozen,mage_main_test,OpenAI GPT-3.5,2264,0.6881625441696113,0.736331977246995
-bilstm,augmented_all_three,mage_ood_gpt4_paraphrased,GPT-4 paraphrased by GPT-3.5,1600,0.140625,0.180916143603148
-bilstm,augmented_all_three,mage_main_test,BigScience,2693,0.014481990345339769,0.025617465716353156
-bilstm,augmented_all_three,mage_main_test,EleutherAI,1442,0.0013869625520110957,0.0055854999503288935
-bilstm,augmented_all_three,mage_main_test,FLAN-T5,4660,0.021030042918454936,0.03442549213456679
-bilstm,augmented_all_three,mage_main_test,GLM,919,0.10554951033732318,0.12712599350639578
-bilstm,augmented_all_three,mage_main_test,LLaMA,3710,0.09784366576819407,0.12392930936095774
-bilstm,augmented_all_three,mage_main_test,OPT,8012,0.012106839740389416,0.02066364234151492
-bilstm,augmented_all_three,mage_main_test,OpenAI GPT-3,4378,0.1726815897670169,0.21117781060190424
-bilstm,augmented_all_three,mage_main_test,OpenAI GPT-3.5,2264,0.38074204946996465,0.4229306401746203
-surface,augmented_all_three,mage_ood_gpt4_paraphrased,GPT-4 paraphrased by GPT-3.5,1600,0.349375,0.4030230538587223
-surface,augmented_all_three,mage_main_test,BigScience,2693,0.20831786112142592,0.23044681726554916
-surface,augmented_all_three,mage_main_test,EleutherAI,1442,0.0006934812760055479,0.003367075569801242
-surface,augmented_all_three,mage_main_test,FLAN-T5,4660,0.3021459227467811,0.34286069927329305
-surface,augmented_all_three,mage_main_test,GLM,919,0.2676822633297062,0.27869553632819966
-surface,augmented_all_three,mage_main_test,LLaMA,3710,0.29568733153638815,0.31176877536233916
-surface,augmented_all_three,mage_main_test,OPT,8012,0.0029955067398901645,0.015481144485996318
-surface,augmented_all_three,mage_main_test,OpenAI GPT-3,4378,0.2832343535861124,0.33521004737626076
-surface,augmented_all_three,mage_main_test,OpenAI GPT-3.5,2264,0.45273851590106007,0.4631799858121099
-text_cnn,augmented_all_three,mage_ood_gpt4_paraphrased,GPT-4 paraphrased by GPT-3.5,1600,0.30375,0.43635118666878325
-text_cnn,augmented_all_three,mage_main_test,BigScience,2693,0.027478648347567768,0.08098202321672053
-text_cnn,augmented_all_three,mage_main_test,EleutherAI,1442,0.004160887656033287,0.02928493968578572
-text_cnn,augmented_all_three,mage_main_test,FLAN-T5,4660,0.02317596566523605,0.0707550362520199
+bilstm,augmented_all_three,mage_main_test,BigScience,2693,0.0144819903453397,0.0256174657163531
+bilstm,augmented_all_three,mage_main_test,EleutherAI,1442,0.001386962552011,0.0055854999503288
+bilstm,augmented_all_three,mage_main_test,FLAN-T5,4660,0.0210300429184549,0.0344254921345667
+bilstm,augmented_all_three,mage_main_test,GLM,919,0.1055495103373231,0.1271259935063957
+bilstm,augmented_all_three,mage_main_test,LLaMA,3710,0.097843665768194,0.1239293093609577
+bilstm,augmented_all_three,mage_main_test,OPT,8012,0.0121068397403894,0.0206636423415149
+bilstm,augmented_all_three,mage_main_test,OpenAI GPT-3,4378,0.1726815897670169,0.2111778106019042
+bilstm,augmented_all_three,mage_main_test,OpenAI GPT-3.5,2264,0.3807420494699646,0.4229306401746203
+surface,augmented_all_three,mage_main_test,BigScience,2693,0.2083178611214259,0.2304468172655491
+surface,augmented_all_three,mage_main_test,EleutherAI,1442,0.0006934812760055,0.0033670755698012
+surface,augmented_all_three,mage_main_test,FLAN-T5,4660,0.3021459227467811,0.342860699273293
+surface,augmented_all_three,mage_main_test,GLM,919,0.2676822633297062,0.2786955363281996
+surface,augmented_all_three,mage_main_test,LLaMA,3710,0.2956873315363881,0.3117687753623391
+surface,augmented_all_three,mage_main_test,OPT,8012,0.0029955067398901,0.0154811444859963
+surface,augmented_all_three,mage_main_test,OpenAI GPT-3,4378,0.2832343535861124,0.3352100473762607
+surface,augmented_all_three,mage_main_test,OpenAI GPT-3.5,2264,0.45273851590106,0.4631799858121099
+text_cnn,augmented_all_three,mage_main_test,BigScience,2693,0.0274786483475677,0.0809820232167205
+text_cnn,augmented_all_three,mage_main_test,EleutherAI,1442,0.0041608876560332,0.0292849396857857
+text_cnn,augmented_all_three,mage_main_test,FLAN-T5,4660,0.023175965665236,0.0707550362520199
 text_cnn,augmented_all_three,mage_main_test,GLM,919,0.1838955386289445,0.2760522937746169
-text_cnn,augmented_all_three,mage_main_test,LLaMA,3710,0.16954177897574124,0.2672912544267392
-text_cnn,augmented_all_three,mage_main_test,OPT,8012,0.04480778831752372,0.09769495300636072
-text_cnn,augmented_all_three,mage_main_test,OpenAI GPT-3,4378,0.2606212882594792,0.37727876749872014
+text_cnn,augmented_all_three,mage_main_test,LLaMA,3710,0.1695417789757412,0.2672912544267392
+text_cnn,augmented_all_three,mage_main_test,OPT,8012,0.0448077883175237,0.0976949530063607
+text_cnn,augmented_all_three,mage_main_test,OpenAI GPT-3,4378,0.2606212882594792,0.3772787674987201
 text_cnn,augmented_all_three,mage_main_test,OpenAI GPT-3.5,2264,0.4929328621908127,0.6026391799714604
-tfidf_lr,augmented_all_three,mage_ood_gpt4_paraphrased,GPT-4 paraphrased by GPT-3.5,1600,0.271875,0.3373262222264524
-tfidf_lr,augmented_all_three,mage_main_test,BigScience,2693,0.019309320460453028,0.06137619936645503
-tfidf_lr,augmented_all_three,mage_main_test,EleutherAI,1442,0.008321775312066574,0.03026385182145788
-tfidf_lr,augmented_all_three,mage_main_test,FLAN-T5,4660,0.019313304721030045,0.06055113315456274
-tfidf_lr,augmented_all_three,mage_main_test,GLM,919,0.18498367791077258,0.22413373692512698
-tfidf_lr,augmented_all_three,mage_main_test,LLaMA,3710,0.16954177897574124,0.215496295835722
-tfidf_lr,augmented_all_three,mage_main_test,OPT,8012,0.044308537194208686,0.08366394324015052
-tfidf_lr,augmented_all_three,mage_main_test,OpenAI GPT-3,4378,0.20328917313841938,0.2569332653616449
-tfidf_lr,augmented_all_three,mage_main_test,OpenAI GPT-3.5,2264,0.4112190812720848,0.44991922638051435
+tfidf_lr,augmented_all_three,mage_main_test,BigScience,2693,0.019309320460453,0.061376199366455
+tfidf_lr,augmented_all_three,mage_main_test,EleutherAI,1442,0.0083217753120665,0.0302638518214578
+tfidf_lr,augmented_all_three,mage_main_test,FLAN-T5,4660,0.01931330472103,0.0605511331545627
+tfidf_lr,augmented_all_three,mage_main_test,GLM,919,0.1849836779107725,0.2241337369251269
+tfidf_lr,augmented_all_three,mage_main_test,LLaMA,3710,0.1695417789757412,0.215496295835722
+tfidf_lr,augmented_all_three,mage_main_test,OPT,8012,0.0443085371942086,0.0836639432401505
+tfidf_lr,augmented_all_three,mage_main_test,OpenAI GPT-3,4378,0.2032891731384193,0.2569332653616449
+tfidf_lr,augmented_all_three,mage_main_test,OpenAI GPT-3.5,2264,0.4112190812720848,0.4499192263805143

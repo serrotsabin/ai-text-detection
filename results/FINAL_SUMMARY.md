@@ -1,6 +1,6 @@
-# AI-Generated Text Detection — final results summary
+# AI-Generated Text Detection: final results summary
 
-Generated 2026-12-06 21:13. Label convention: 0 = human, 1 = AI. All thresholds chosen on HC3 validation (or source-domain validation for held-out-domain folds).
+Generated 2026-12-07 08:15. Label convention: 0 = human, 1 = AI. All thresholds chosen on HC3 validation (or source-domain validation for held-out-domain folds).
 
 ## Verification
 
@@ -10,7 +10,7 @@ Generated 2026-12-06 21:13. Label convention: 0 = human, 1 = AI. All thresholds 
 
 | Promised item | Status | Evidence |
 |---|---|---|
-| Question-grouped, deduplicated HC3 splits | done | data/processed/hc3_split_manifest.csv |
+| Question-grouped, deduplicated HC3 splits | done | results/tables/data_audit/hc3_cross_split_overlap_counts.csv |
 | Six compact models + DistilBERT | done | results/distilbert/hc3_test/metrics.json |
 | Macro F1, per-class recall, AUROC, confusion matrices | done | results/text_cnn/hc3_test/confusion_matrix.png |
 | Bootstrap confidence intervals | done | results/tables/bootstrap_confidence_intervals.csv |
@@ -124,11 +124,19 @@ In-domain → held-out Macro F1 on the held-out domain's test split.
 | EleutherAI | 0.0014 | 0.0069 | 0.0069 | 0.0042 | 0.0090 | 0.0049 | 0.0340 |
 | FLAN-T5 | 0.0296 | 0.0556 | 0.4421 | 0.0307 | 0.0204 | 0.0260 | 0.0685 |
 | GLM | 0.1197 | 0.4124 | 0.3090 | 0.1926 | 0.1882 | 0.1828 | 0.2427 |
-| GPT-4 paraphrased by GPT-3.5 | 0.1494 | 0.4644 | 0.4562 | 0.2800 | 0.2744 | 0.2500 | 0.3475 |
 | LLaMA | 0.1173 | 0.3453 | 0.3345 | 0.1916 | 0.1698 | 0.1615 | 0.2461 |
 | OPT | 0.0114 | 0.0479 | 0.0171 | 0.0451 | 0.0463 | 0.0357 | 0.0755 |
 | OpenAI GPT-3 | 0.1843 | 0.5254 | 0.4182 | 0.2830 | 0.2049 | 0.1948 | 0.2871 |
 | OpenAI GPT-3.5 | 0.3772 | 0.6882 | 0.5804 | 0.4996 | 0.4143 | 0.3989 | 0.5406 |
+
+### Expanded paraphrase set: AI recall by source of the paraphrased text
+
+MAGE labels every GPT-3.5 paraphrase as machine-generated, including paraphrases of human texts.
+
+| generator_family | bilstm | distilbert | surface | text_cnn | tfidf_lr | tfidf_mlp | vanilla_rnn |
+|---|---|---|---|---|---|---|---|
+| GPT-4 paraphrased by GPT-3.5 | 0.2213 | 0.5938 | 0.5475 | 0.3550 | 0.3400 | 0.2925 | 0.4725 |
+| Human text paraphrased by GPT-3.5 | 0.0775 | 0.3350 | 0.3650 | 0.2050 | 0.2087 | 0.2075 | 0.2225 |
 
 ## Test-time perturbations (Macro F1 change, frozen models)
 

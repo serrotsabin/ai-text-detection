@@ -76,7 +76,10 @@ fi
 
 if want check; then stage "1/9 environment check"; run check "$PY" scripts/check_environment.py; fi
 if want tests; then stage "2/9 unit tests"; run tests "$PY" -m unittest discover -s tests -v; fi
-if want verify; then stage "3/9 verify data, results and checkpoints"; run verify "$PY" -m src.evaluation.verify_results; fi
+if want verify; then
+  stage "3/9 verify data, results and checkpoints"
+  run verify "$PY" -m src.evaluation.verify_results
+fi
 
 if want analyses; then
   stage "4/9 per-domain metrics, capitalization and DistilBERT robustness"
